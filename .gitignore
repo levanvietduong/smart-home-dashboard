@@ -1,34 +1,40 @@
-# Python
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
 
 # Virtual environments
 .venv/
 venv/
-ENV/
 env/
+ENV/
 
-# IDE/editor
+# IDE/editor files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build artifacts
+# Build and packaging artifacts
 build/
 dist/
 *.spec
 *.exe
 *.dll
 *.so
+*.dylib
 
-# Local data / databases
+# Local databases and runtime data
 *.db
 *.sqlite3
 *.sqlite
-
-# Logs
 *.log
+*.pid
 
-# OS files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Project-specific local files
+smarthome.db
