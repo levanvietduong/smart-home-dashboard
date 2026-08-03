@@ -1,0 +1,98 @@
+================================================================================
+                   ⚡ ĐỌC FILE NÀY TRƯỚC TIÊN! ⚡
+================================================================================
+
+Nếu bạn vừa extract/download ứng dụng HUST SmartHome, vui lòng làm theo 
+các bước sau TRƯỚC KHI chạy SmartHome.exe:
+
+================================================================================
+📋 BƯỚC 1: CHẠY INIT_DB.PY ĐỂ TẠO DATABASE
+================================================================================
+
+Mở Command Prompt (cmd.exe) ở thư mục này và chạy:
+
+  python init_db.py
+
+Hoặc nếu Python không được nhận diện:
+
+  "C:\Program Files\Python310\python.exe" init_db.py
+
+⏳ Chờ khi đến khi thấy dòng:
+  ✅ KHỞI TẠO CƠ SỞ DỮ LIỆU 'smarthome.db' TRỌN VẸN THÀNH CÔNG!
+
+================================================================================
+📋 BƯỚC 2: COPY FILE SMARTHOME.DB
+================================================================================
+
+Sau khi init_db.py chạy xong:
+
+  1. Tìm file: smarthome.db (ở thư mục hiện tại)
+  2. Copy nó
+  3. Paste vào: dist\SmartHome\_internal\
+  4. Ghi đè file cũ (nếu có)
+
+================================================================================
+📋 BƯỚC 3: CHẠY SMARTHOME.EXE
+================================================================================
+
+Bây giờ có thể:
+
+  1. Vào thư mục: dist\SmartHome\
+  2. Double-click: SmartHome.exe
+  3. Đăng nhập bằng một trong các tài khoản:
+     • admin / admin123 (Admin - Quyền toàn bộ)
+     • manager1 / manager123 (Manager - Quản lý khu vực)
+     • viewer1 / viewer123 (Viewer - Chỉ xem)
+
+✅ TẤT CẢ XONG! CHÚC BẠN SỬ DỤNG VUI VẺ 🎉
+
+================================================================================
+❌ NẾU GẶP LỖI?
+================================================================================
+
+• Lỗi "command not found: python"
+  → Cài Python từ python.org
+  → Hoặc sử dụng đường dẫn đầy đủ (xem trên)
+
+• Lỗi "Foreign key constraint failed"
+  → Xóa file smarthome.db (nếu tồn tại)
+  → Chạy lại init_db.py
+
+• SmartHome.exe báo lỗi database
+  → Kiểm tra file smarthome.db ở dist\SmartHome\_internal\
+  → Nếu không có → Chạy lại init_db.py + Copy file
+
+• Cần chi tiết hơn?
+  → Vào thư mục dist\SmartHome\
+  → Đọc file SETUP_GUIDE.txt
+
+================================================================================
+
+💡 LƯU Ý: 
+  • Bước này chỉ cần làm 1 lần duy nhất
+  • Lần sau chỉ cần chạy SmartHome.exe là xong
+  • Dữ liệu sẽ được giữ lại từ lần chạy trước
+
+================================================================================
+
+📌 CẤU TRÚC THƯ MỤC:
+
+doan2/                     ← BẠN ĐANG Ở ĐÂY
+├── init_db.py            ← Chạy file này!
+├── main.py
+├── *.py (files khác)
+└── dist/SmartHome/       ← Ứng dụng chính
+    ├── SmartHome.exe     ← Double-click để chạy
+    ├── _internal/
+    │   ├── smarthome.db  ← Copy file vào đây
+    │   └── ...
+    └── [Các file hướng dẫn]
+
+================================================================================
+
+✨ Xong! Bây giờ bạn đã sẵn sàng để sử dụng HUST SmartHome System! 🚀
+
+Vui lòng đọc SETUP_GUIDE.txt (trong thư mục dist/SmartHome/) 
+nếu bạn cần hướng dẫn chi tiết hơn.
+
+================================================================================
