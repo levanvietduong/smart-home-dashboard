@@ -1,6 +1,10 @@
 # Smart Home Dashboard
 
-Ứng dụng desktop quản lý thiết bị và khu vực trong nhà thông minh, được xây dựng bằng Python và Tkinter.
+Ứng dụng desktop quản lý thiết bị và khu vực trong nhà thông minh, được xây dựng bằng Python và PyQt5.
+
+## Demo
+
+![Demo screenshot](assets/demo-screenshot.png)
 
 ## Tính năng
 
@@ -13,12 +17,14 @@
 ## Cài đặt
 
 1. Tạo môi trường ảo:
+
    ```bash
    python -m venv .venv
    .venv\Scripts\activate
    ```
 
 2. Cài đặt các thư viện cần thiết:
+
    ```bash
    pip install -r requirements.txt
    ```
